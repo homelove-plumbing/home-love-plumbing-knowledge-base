@@ -5,6 +5,7 @@
 
 ## Core Services
 
+* [Emergency Plumbing Cost Estimation](emergency-plumbing-cost-estimation.md)
 * [After-Hours Plumbing Service](after-hours-plumbing-service.md)
 
 ## Drains & Sewer
@@ -28,6 +29,7 @@
 ## Fixtures, Kitchen & Bath
 
 * [Overflowing Toilet](overflowing-toilet.md)
+* [Garbage Disposal Emergency](garbage-disposal-emergency.md)
 
 ## Gas, Backflow & Sump
 
@@ -36,6 +38,7 @@
 
 ## More Topics
 
+* [Water Pressure Regulator Failure](water-pressure-regulator-failure.md)
 * [Plumbing Shut Off Valve](plumbing-shut-off-valve.md)
 * [Surface Water Flooding](surface-water-flooding.md)
 * [Flood Cleanup](flood-cleanup.md)

@@ -14,7 +14,7 @@ A toilet overflow presents several physical dimensions that allow a plumber to g
 
 ### How an overflowing toilet relates to the broader plumbing system
 
-An overflowing toilet forms one part of a home's overall plumbing system. Uncontrolled water discharge can damage flooring, ceiling material below the bathroom, and electrical systems within minutes. See [Emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services). A toilet overflow sometimes appears as a downstream symptom of a larger system failure. A [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure) that lets supply pressure spike can push the fill valve open beyond its rated capacity, overfill the tank, and send water through the overflow tube without stopping. In the same way, a [backflow prevention device failure](backflow-prevention-device-failure.md) can let waste water reverse direction inside the drain line, push back into the toilet bowl, and produce overflow from below instead of from the tank. A blocked toilet overflow that affects multiple fixtures at the same time frequently indicates a sewer line obstruction that impacts the entire drain stack along with the toilet.
+An overflowing toilet forms one part of a home's overall plumbing system. Uncontrolled water discharge can damage flooring, ceiling material below the bathroom, and electrical systems within minutes. See [Emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services). A toilet overflow sometimes appears as a downstream symptom of a larger system failure. A [water pressure regulator failure](water-pressure-regulator-failure.md) that lets supply pressure spike can push the fill valve open beyond its rated capacity, overfill the tank, and send water through the overflow tube without stopping. In the same way, a [backflow prevention device failure](backflow-prevention-device-failure.md) can let waste water reverse direction inside the drain line, push back into the toilet bowl, and produce overflow from below instead of from the tank. A blocked toilet overflow that affects multiple fixtures at the same time frequently indicates a sewer line obstruction that impacts the entire drain stack along with the toilet.
 
 ### Common signs and causes of an overflowing toilet emergency
 
@@ -32,7 +32,7 @@ Emergency overflowing toilet repair follows a defined sequence no matter what ca
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure)
+- [water pressure regulator failure](water-pressure-regulator-failure.md)
 
 - [backflow prevention device failure](backflow-prevention-device-failure.md)
 

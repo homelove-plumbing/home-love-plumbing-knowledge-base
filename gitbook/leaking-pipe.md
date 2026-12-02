@@ -10,7 +10,7 @@ A leaking pipe involves failure at one of three locations: the pipe body, the jo
 
 ### Measurable attributes of a pipe leak
 
-A pipe leak presents several measurable attributes that establish urgency and repair scope. Leak size, recorded in millimeters of opening, serves as the primary indicator of severity: a pinhole under 1 mm may lose only a few drops per minute, while a crack wider than 5 mm can release water fast enough to damage drywall within hours. Leak rate, given in drops per minute or milliliters per hour, converts size into actual water loss and supports estimation of the effect on a water bill prior to repair. Pressure drop, measured in psi, indicates how far the system has fallen below normal operating pressure, which in a residential supply line normally sits between 40 and 80 psi. Water flow rate through the leak, expressed in liters per minute, increases with both opening size and line pressure, meaning a small crack under high pressure can discharge more water than a larger crack on a low-pressure branch line. Pipe material influences the repair method because copper, PVC and PEX exhibit different failure modes, temperature tolerances and approved repair techniques. Elevated line pressure frequently causes leaks, and [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure) appears as a documented cause of pipe leaks in Clearwater homes.
+A pipe leak presents several measurable attributes that establish urgency and repair scope. Leak size, recorded in millimeters of opening, serves as the primary indicator of severity: a pinhole under 1 mm may lose only a few drops per minute, while a crack wider than 5 mm can release water fast enough to damage drywall within hours. Leak rate, given in drops per minute or milliliters per hour, converts size into actual water loss and supports estimation of the effect on a water bill prior to repair. Pressure drop, measured in psi, indicates how far the system has fallen below normal operating pressure, which in a residential supply line normally sits between 40 and 80 psi. Water flow rate through the leak, expressed in liters per minute, increases with both opening size and line pressure, meaning a small crack under high pressure can discharge more water than a larger crack on a low-pressure branch line. Pipe material influences the repair method because copper, PVC and PEX exhibit different failure modes, temperature tolerances and approved repair techniques. Elevated line pressure frequently causes leaks, and [water pressure regulator failure](water-pressure-regulator-failure.md) appears as a documented cause of pipe leaks in Clearwater homes.
 
 ### How a leaking pipe relates to the broader plumbing system
 
@@ -32,7 +32,7 @@ Leaking pipe repair includes a range of methods selected according to the leak o
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure)
+- [water pressure regulator failure](water-pressure-regulator-failure.md)
 
 - [backflow prevention device failure](backflow-prevention-device-failure.md)
 

@@ -10,7 +10,7 @@ Backflow Prevention Device Failure includes any breakdown in the core components
 
 ### Measurable attributes: pressure drop, flow rate disruption and contamination level
 
-Backflow Prevention Device Failure creates measurable changes across several system attributes that a licensed plumber can test on-site. A pressure drop across the device serves as the first indicator because a healthy assembly holds a defined pressure differential; any reading outside that range signals valve or seal failure. Flow rate disruption appears as a percentage change from the baseline and shows the extent of reverse flow through the line. Contamination level, expressed in parts per million, indicates how much foreign material has entered the potable supply. Severity receives classification as partial or complete according to whether the device still offers any resistance to reverse flow. Duration matters because contamination present for hours or days spreads farther into the distribution system than a failure caught within minutes. A [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure) upstream can accelerate a backflow event by creating the pressure imbalance that drives reverse flow. Home Love Plumbing holds plumbing license CFC1426222 and provides service to Clearwater, Belleair, Dunedin, Largo, Safety Harbor, and many additional communities throughout the region.
+Backflow Prevention Device Failure creates measurable changes across several system attributes that a licensed plumber can test on-site. A pressure drop across the device serves as the first indicator because a healthy assembly holds a defined pressure differential; any reading outside that range signals valve or seal failure. Flow rate disruption appears as a percentage change from the baseline and shows the extent of reverse flow through the line. Contamination level, expressed in parts per million, indicates how much foreign material has entered the potable supply. Severity receives classification as partial or complete according to whether the device still offers any resistance to reverse flow. Duration matters because contamination present for hours or days spreads farther into the distribution system than a failure caught within minutes. A [water pressure regulator failure](water-pressure-regulator-failure.md) upstream can accelerate a backflow event by creating the pressure imbalance that drives reverse flow. Home Love Plumbing holds plumbing license CFC1426222 and provides service to Clearwater, Belleair, Dunedin, Largo, Safety Harbor, and many additional communities throughout the region.
 
 ### Causes of backflow prevention device failure
 
@@ -32,7 +32,7 @@ Emergency backflow prevention device failure repair becomes necessary any time c
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure)
+- [water pressure regulator failure](water-pressure-regulator-failure.md)
 
 - [major water leak](major-water-leak.md)
 

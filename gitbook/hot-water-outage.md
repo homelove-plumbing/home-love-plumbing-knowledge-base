@@ -34,7 +34,7 @@ Hot water failure has several distinct causes, each with a recognizable sign at 
 
 - **Leak at the tank or supply line:** A leak drops tank pressure and volume, reducing hot water availability before producing a full outage.
 
-A garbage disposal that jams and trips a circuit breaker on a shared electrical panel can, in rare cases, cut power to an electric water heater on the same circuit. [Garbage disposal emergencies](https://home-love-plumbing.mintlify.site/garbage-disposal-emergency) are worth checking when a hot water outage appears suddenly with no obvious heater fault.
+A garbage disposal that jams and trips a circuit breaker on a shared electrical panel can, in rare cases, cut power to an electric water heater on the same circuit. [Garbage disposal emergencies](garbage-disposal-emergency.md) are worth checking when a hot water outage appears suddenly with no obvious heater fault.
 
 ### Hot water outage versus continuous hot water supply
 
@@ -50,7 +50,7 @@ Fixing a hot water outage in Clearwater requires a plumber licensed to work on w
 
 - [sewer line emergency](sewer-line-emergency.md)
 
-- [garbage disposal emergency](https://home-love-plumbing.mintlify.site/garbage-disposal-emergency)
+- [garbage disposal emergency](garbage-disposal-emergency.md)
 
 ---
 

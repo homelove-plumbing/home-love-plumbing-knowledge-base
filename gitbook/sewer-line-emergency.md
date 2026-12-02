@@ -18,7 +18,7 @@ Sewer line emergencies begin in one of two places: the main sewer line that exte
 
 ### Signs that a sewer backup requires urgent repair
 
-A sewer blockage generates distinct warning signs that differentiate it from an ordinary slow drain. Several drains gurgling or backing up together indicate a main-line obstruction instead of a localized clog. Sewage odor rising from floor drains, toilets or cleanout caps shows wastewater sits under back-pressure inside the pipe. Wet patches or unusually green grass above the sewer line route in the yard signal a leak or burst that releases effluent into the soil. Any sewage visible at floor level inside the building signals a complete blockage and constitutes an urgent sewer line emergency repair situation that cannot wait. The same level of urgency applies to a [garbage disposal emergency](https://home-love-plumbing.mintlify.site/garbage-disposal-emergency), where a failed unit can add to drain-line back-pressure when the blockage reaches the branch line. [Major water leak](major-water-leak.md) indicators frequently overlap with sewer line symptoms and require prompt evaluation.
+A sewer blockage generates distinct warning signs that differentiate it from an ordinary slow drain. Several drains gurgling or backing up together indicate a main-line obstruction instead of a localized clog. Sewage odor rising from floor drains, toilets or cleanout caps shows wastewater sits under back-pressure inside the pipe. Wet patches or unusually green grass above the sewer line route in the yard signal a leak or burst that releases effluent into the soil. Any sewage visible at floor level inside the building signals a complete blockage and constitutes an urgent sewer line emergency repair situation that cannot wait. The same level of urgency applies to a [garbage disposal emergency](garbage-disposal-emergency.md), where a failed unit can add to drain-line back-pressure when the blockage reaches the branch line. [Major water leak](major-water-leak.md) indicators frequently overlap with sewer line symptoms and require prompt evaluation.
 
 ### How a sewer line emergency relates to the broader plumbing system
 
@@ -32,7 +32,7 @@ A sewer line emergency differs from sewer line maintenance and from sewer line r
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [garbage disposal emergency](https://home-love-plumbing.mintlify.site/garbage-disposal-emergency)
+- [garbage disposal emergency](garbage-disposal-emergency.md)
 
 - [hot water outage](hot-water-outage.md)
 

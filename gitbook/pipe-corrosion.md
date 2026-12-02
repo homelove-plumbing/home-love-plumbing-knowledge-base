@@ -30,7 +30,7 @@ Pipe corrosion advances at rates that specific measurements can track. Those num
 
 - **Pipe wall thickness reduction:** Pipe wall thickness reduction is the cumulative result of all corrosion mechanisms and is the final measurement used to decide whether a pipe can be repaired or must be replaced entirely.
 
-Water pressure interacts with these measurements. Elevated pressure accelerates erosion corrosion because fast-moving water physically strips the protective oxide layer from the pipe interior. [Water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure) removes the pressure ceiling that protects aging pipes from this accelerated wear. Home Love Plumbing serves Clearwater and holds plumbing license CFC1426222.
+Water pressure interacts with these measurements. Elevated pressure accelerates erosion corrosion because fast-moving water physically strips the protective oxide layer from the pipe interior. [Water pressure regulator failure](water-pressure-regulator-failure.md) removes the pressure ceiling that protects aging pipes from this accelerated wear. Home Love Plumbing serves Clearwater and holds plumbing license CFC1426222.
 
 ### Signs of pipe corrosion in a plumbing system
 
@@ -72,7 +72,7 @@ A corroded pipes maintenance schedule that includes annual water quality testing
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [water pressure regulator failure](https://home-love-plumbing.mintlify.site/water-pressure-regulator-failure)
+- [water pressure regulator failure](water-pressure-regulator-failure.md)
 
 - [backflow prevention device failure](backflow-prevention-device-failure.md)
 
