@@ -22,7 +22,9 @@
         "pages": [
           "sewer-line-emergency",
           "drain-snake-equipment",
-          "severe-drain-clog"
+          "severe-drain-clog",
+          "slow-drain",
+          "bellied-sewer-line"
         ]
       },
       {
@@ -46,7 +48,9 @@
         "group": "Fixtures, Kitchen & Bath",
         "pages": [
           "overflowing-toilet",
-          "running-toilet"
+          "running-toilet",
+          "garbage-disposal-emergency",
+          "faucets"
         ]
       },
       {
@@ -57,6 +61,13 @@
         ]
       },
       {
+        "group": "Standards & Licensing",
+        "pages": [
+          "florida-plumbing-contractor-license",
+          "video-plumbing-inspection"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
           "water-pressure-regulator-failure",
@@ -64,8 +75,10 @@
           "main-water-shutoff-valve",
           "plumbing-shut-off-valve",
           "tree-root-intrusion",
+          "flooded-basement",
           "surface-water-flooding",
-          "flood-cleanup"
+          "flood-cleanup",
+          "structural-water-damage"
         ]
       },
       {
