@@ -56,7 +56,7 @@ Backflow events introduce contaminated or chemically aggressive water into suppl
 
 Corroded pipe maintenance remains a recurring requirement in any building with metal pipe infrastructure older than 20 years. Maintenance involves flushing lines to remove loose scale, testing water pH and hardness, and inspecting accessible pipe sections for pitting. Sections where wall thickness reduction has crossed the threshold for safe operation must be replaced. A licensed plumber can perform a pipe inspection and recommend re-pipe or targeted pipe repair based on measured wall thickness and corrosion rate data. Home Love Plumbing holds state plumbing license CFC1426222.
 
-Emergency plumbing service addresses burst or heavily corroded pipes that cannot wait for a scheduled appointment. The service stops water damage before it spreads to flooring, cabinetry and structural framing. [Leaking pipe](leaking-pipe.md) repairs in these cases often require immediate isolation of the affected line using the [main water shutoff valve](https://home-love-plumbing.mintlify.site/main-water-shutoff-valve).
+Emergency plumbing service addresses burst or heavily corroded pipes that cannot wait for a scheduled appointment. The service stops water damage before it spreads to flooring, cabinetry and structural framing. [Leaking pipe](leaking-pipe.md) repairs in these cases often require immediate isolation of the affected line using the [main water shutoff valve](main-water-shutoff-valve.md).
 
 ### Corrosion prevention and pipe integrity
 

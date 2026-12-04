@@ -30,6 +30,7 @@
 
 * [Overflowing Toilet](overflowing-toilet.md)
 * [Garbage Disposal Emergency](garbage-disposal-emergency.md)
+* [Faucets](faucets.md)
 
 ## Gas, Backflow & Sump
 
@@ -39,6 +40,8 @@
 ## More Topics
 
 * [Water Pressure Regulator Failure](water-pressure-regulator-failure.md)
+* [Main Water Shutoff Valve](main-water-shutoff-valve.md)
 * [Plumbing Shut Off Valve](plumbing-shut-off-valve.md)
 * [Surface Water Flooding](surface-water-flooding.md)
 * [Flood Cleanup](flood-cleanup.md)
+* [Structural Water Damage](structural-water-damage.md)
