@@ -23,7 +23,10 @@
           "sewer-line-emergency",
           "drain-snake-equipment",
           "severe-drain-clog",
+          "french-drain",
+          "storm-drain-systems",
           "slow-drain",
+          "blocked-sewer-line",
           "bellied-sewer-line"
         ]
       },
