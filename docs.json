@@ -24,6 +24,7 @@
           "drain-snake-equipment",
           "severe-drain-clog",
           "french-drain",
+          "downspout-drainage",
           "storm-drain-systems",
           "slow-drain",
           "blocked-sewer-line",
@@ -44,7 +45,8 @@
           "pipe-insulation",
           "major-water-leak",
           "leaking-pipe",
-          "pipe-corrosion"
+          "pipe-corrosion",
+          "leak-detection"
         ]
       },
       {
@@ -53,7 +55,8 @@
           "overflowing-toilet",
           "running-toilet",
           "garbage-disposal-emergency",
-          "faucets"
+          "faucets",
+          "garbage-disposals"
         ]
       },
       {
@@ -67,7 +70,8 @@
         "group": "Standards & Licensing",
         "pages": [
           "florida-plumbing-contractor-license",
-          "video-plumbing-inspection"
+          "video-plumbing-inspection",
+          "plumbing-code-compliance"
         ]
       },
       {
@@ -81,7 +85,8 @@
           "flooded-basement",
           "surface-water-flooding",
           "flood-cleanup",
-          "structural-water-damage"
+          "structural-water-damage",
+          "main-line-stoppage"
         ]
       },
       {
