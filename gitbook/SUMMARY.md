@@ -13,6 +13,7 @@
 * [Sewer Line Emergency](sewer-line-emergency.md)
 * [Drain Snake Equipment](drain-snake-equipment.md)
 * [Severe Drain Clog](severe-drain-clog.md)
+* [Bellied Sewer Line](bellied-sewer-line.md)
 
 ## Water Heaters
 
@@ -29,6 +30,7 @@
 ## Fixtures, Kitchen & Bath
 
 * [Overflowing Toilet](overflowing-toilet.md)
+* [Running Toilet](running-toilet.md)
 * [Garbage Disposal Emergency](garbage-disposal-emergency.md)
 * [Faucets](faucets.md)
 
@@ -45,3 +47,4 @@
 * [Surface Water Flooding](surface-water-flooding.md)
 * [Flood Cleanup](flood-cleanup.md)
 * [Structural Water Damage](structural-water-damage.md)
+* [Main Line Stoppage](main-line-stoppage.md)
