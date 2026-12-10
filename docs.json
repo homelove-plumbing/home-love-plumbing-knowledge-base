@@ -28,6 +28,7 @@
           "storm-drain-systems",
           "slow-drain",
           "blocked-sewer-line",
+          "collapsed-sewer-lines",
           "bellied-sewer-line"
         ]
       },
@@ -46,7 +47,9 @@
           "major-water-leak",
           "leaking-pipe",
           "pipe-corrosion",
-          "leak-detection"
+          "leak-detection",
+          "pipe-lining",
+          "pipe-bursting"
         ]
       },
       {
@@ -63,7 +66,8 @@
         "group": "Gas, Backflow & Sump",
         "pages": [
           "backflow-prevention-device-failure",
-          "gas-leak"
+          "gas-leak",
+          "backflow-certification"
         ]
       },
       {
@@ -86,7 +90,8 @@
           "surface-water-flooding",
           "flood-cleanup",
           "structural-water-damage",
-          "main-line-stoppage"
+          "main-line-stoppage",
+          "water-pressure-issues"
         ]
       },
       {
