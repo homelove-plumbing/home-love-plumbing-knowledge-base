@@ -13,6 +13,8 @@
 * [Sewer Line Emergency](sewer-line-emergency.md)
 * [Drain Snake Equipment](drain-snake-equipment.md)
 * [Severe Drain Clog](severe-drain-clog.md)
+* [French Drain](french-drain.md)
+* [Storm Drain Systems](storm-drain-systems.md)
 * [Bellied Sewer Line](bellied-sewer-line.md)
 
 ## Water Heaters
@@ -26,6 +28,7 @@
 * [Major Water Leak](major-water-leak.md)
 * [Leaking Pipe](leaking-pipe.md)
 * [Pipe Corrosion](pipe-corrosion.md)
+* [Pipe Bursting](pipe-bursting.md)
 
 ## Fixtures, Kitchen & Bath
 
@@ -38,12 +41,14 @@
 
 * [Backflow Prevention Device Failure](backflow-prevention-device-failure.md)
 * [Gas Leak](gas-leak.md)
+* [Backflow Certification](backflow-certification.md)
 
 ## More Topics
 
 * [Water Pressure Regulator Failure](water-pressure-regulator-failure.md)
 * [Main Water Shutoff Valve](main-water-shutoff-valve.md)
 * [Plumbing Shut Off Valve](plumbing-shut-off-valve.md)
+* [Tree Root Intrusion](tree-root-intrusion.md)
 * [Surface Water Flooding](surface-water-flooding.md)
 * [Flood Cleanup](flood-cleanup.md)
 * [Structural Water Damage](structural-water-damage.md)
