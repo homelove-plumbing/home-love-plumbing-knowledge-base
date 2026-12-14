@@ -58,6 +58,7 @@
           "overflowing-toilet",
           "running-toilet",
           "garbage-disposal-emergency",
+          "toilets",
           "faucets",
           "garbage-disposals"
         ]
@@ -74,6 +75,7 @@
         "group": "Standards & Licensing",
         "pages": [
           "florida-plumbing-contractor-license",
+          "clog-inspection",
           "video-plumbing-inspection",
           "plumbing-code-compliance"
         ]
@@ -90,8 +92,10 @@
           "surface-water-flooding",
           "flood-cleanup",
           "structural-water-damage",
+          "p-traps",
           "main-line-stoppage",
-          "water-pressure-issues"
+          "water-pressure-issues",
+          "workmanship-warranty"
         ]
       },
       {
