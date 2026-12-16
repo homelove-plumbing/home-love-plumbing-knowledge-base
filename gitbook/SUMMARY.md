@@ -36,6 +36,7 @@
 * [Running Toilet](running-toilet.md)
 * [Garbage Disposal Emergency](garbage-disposal-emergency.md)
 * [Faucets](faucets.md)
+* [Garbage Disposals](garbage-disposals.md)
 
 ## Gas, Backflow & Sump
 
@@ -43,13 +44,19 @@
 * [Gas Leak](gas-leak.md)
 * [Backflow Certification](backflow-certification.md)
 
+## Standards & Licensing
+
+* [Plumbing Code Compliance](plumbing-code-compliance.md)
+
 ## More Topics
 
 * [Water Pressure Regulator Failure](water-pressure-regulator-failure.md)
 * [Main Water Shutoff Valve](main-water-shutoff-valve.md)
 * [Plumbing Shut Off Valve](plumbing-shut-off-valve.md)
 * [Tree Root Intrusion](tree-root-intrusion.md)
+* [Flooded Basement](flooded-basement.md)
 * [Surface Water Flooding](surface-water-flooding.md)
 * [Flood Cleanup](flood-cleanup.md)
 * [Structural Water Damage](structural-water-damage.md)
+* [P-Traps](p-traps.md)
 * [Main Line Stoppage](main-line-stoppage.md)

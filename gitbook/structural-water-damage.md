@@ -32,7 +32,7 @@ Structural water damage consists of three overlapping processes that reinforce e
 
 ### How structural water damage relates to plumbing system failure
 
-Structural water damage occurs from plumbing system failure more often than from weather events in single-family homes. A slow leak at a supply line fitting inside a wall can deliver enough water over weeks or months to raise moisture content in adjacent framing past the decay threshold without producing any visible pooling. Pinhole leaks in copper pipe, failed wax rings at toilet bases, and cracked drain lines under slabs all introduce water directly against wood or concrete in locations that dry slowly or not at all. Emergency plumber services address the active source first, which is the necessary first step before any structural assessment or repair can begin. A [flooded basement](https://home-love-plumbing.mintlify.site/flooded-basement) is one of the fastest paths to architectural water damage because standing water saturates sill plates, bottom plates and any wood in contact with the foundation. Many property owners contact a licensed contractor after [major water leak](major-water-leak.md) events to stop active flow before framing saturation increases.
+Structural water damage occurs from plumbing system failure more often than from weather events in single-family homes. A slow leak at a supply line fitting inside a wall can deliver enough water over weeks or months to raise moisture content in adjacent framing past the decay threshold without producing any visible pooling. Pinhole leaks in copper pipe, failed wax rings at toilet bases, and cracked drain lines under slabs all introduce water directly against wood or concrete in locations that dry slowly or not at all. Emergency plumber services address the active source first, which is the necessary first step before any structural assessment or repair can begin. A [flooded basement](flooded-basement.md) is one of the fastest paths to architectural water damage because standing water saturates sill plates, bottom plates and any wood in contact with the foundation. Many property owners contact a licensed contractor after [major water leak](major-water-leak.md) events to stop active flow before framing saturation increases.
 
 ### Structural water damage inspection
 
@@ -46,7 +46,7 @@ Structural integrity is what building water damage destroys. A structurally soun
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [flooded basement](https://home-love-plumbing.mintlify.site/flooded-basement)
+- [flooded basement](flooded-basement.md)
 
 ---
 
