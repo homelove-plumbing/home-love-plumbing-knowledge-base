@@ -14,7 +14,7 @@ Sewer pipe belly severity is described by four measurable attributes: sag depth,
 
 ### How a bellied sewer line relates to the broader drainage system
 
-A bellied sewer line disrupts the sewer drainage system that connects every fixture in a home or business to the municipal sewer main. Gravity is the only force moving waste through a residential lateral, so the continuous downward slope, typically 1/4 inch of drop per foot of run, is not optional. When a belly removes that slope from even a short section, solids settle out of suspension and begin to accumulate at the low point. Over time the accumulation narrows the effective pipe diameter, raises the risk of a full blockage, and creates conditions where hydrogen sulfide gas can build up in the trapped water. A bellied sewer line that goes unrepaired long enough can progress into a collapsed pipe, a more severe failure where the pipe wall itself gives way. A camera inspection of the lateral is the standard method for confirming which problem is present before any work begins. [Collapsed sewer lines](https://home-love-plumbing.mintlify.site/collapsed-sewer-lines) require more extensive excavation or pipe replacement than a belly caught early.
+A bellied sewer line disrupts the sewer drainage system that connects every fixture in a home or business to the municipal sewer main. Gravity is the only force moving waste through a residential lateral, so the continuous downward slope, typically 1/4 inch of drop per foot of run, is not optional. When a belly removes that slope from even a short section, solids settle out of suspension and begin to accumulate at the low point. Over time the accumulation narrows the effective pipe diameter, raises the risk of a full blockage, and creates conditions where hydrogen sulfide gas can build up in the trapped water. A bellied sewer line that goes unrepaired long enough can progress into a collapsed pipe, a more severe failure where the pipe wall itself gives way. A camera inspection of the lateral is the standard method for confirming which problem is present before any work begins. [Collapsed sewer lines](collapsed-sewer-lines.md) require more extensive excavation or pipe replacement than a belly caught early.
 
 ### Common signs of a sewer belly
 
@@ -32,7 +32,7 @@ A properly graded sewer line is the direct opposite of a bellied pipe. A properl
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [collapsed sewer lines](https://home-love-plumbing.mintlify.site/collapsed-sewer-lines)
+- [collapsed sewer lines](collapsed-sewer-lines.md)
 
 ---
 
