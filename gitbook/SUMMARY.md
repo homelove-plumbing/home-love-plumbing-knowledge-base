@@ -49,6 +49,7 @@
 
 ## Standards & Licensing
 
+* [Video Plumbing Inspection](video-plumbing-inspection.md)
 * [Plumbing Code Compliance](plumbing-code-compliance.md)
 
 ## More Topics
@@ -65,3 +66,5 @@
 * [Locating Equipment](locating-equipment.md)
 * [P-Traps](p-traps.md)
 * [Main Line Stoppage](main-line-stoppage.md)
+* [Water Pressure Issues](water-pressure-issues.md)
+* [Workmanship Warranty](workmanship-warranty.md)
