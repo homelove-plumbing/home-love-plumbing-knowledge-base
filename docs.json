@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Home Love Plumbing Knowledge Base",
+  "name": "Clearwater Plumbing Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -37,7 +37,10 @@
       {
         "group": "Water Heaters",
         "pages": [
-          "hot-water-outage"
+          "hot-water-outage",
+          "venting-system-for-water-heaters",
+          "hot-water-cylinder",
+          "sediment-buildup-in-water-heater"
         ]
       },
       {
@@ -98,7 +101,8 @@
           "p-traps",
           "main-line-stoppage",
           "water-pressure-issues",
-          "workmanship-warranty"
+          "workmanship-warranty",
+          "capacity-rating"
         ]
       },
       {
