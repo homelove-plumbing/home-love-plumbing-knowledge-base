@@ -31,6 +31,8 @@
 * [Major Water Leak](major-water-leak.md)
 * [Leaking Pipe](leaking-pipe.md)
 * [Pipe Corrosion](pipe-corrosion.md)
+* [Leak Detection](leak-detection.md)
+* [Pipe Lining](pipe-lining.md)
 * [Pipe Bursting](pipe-bursting.md)
 
 ## Fixtures, Kitchen & Bath
@@ -49,6 +51,7 @@
 
 ## Standards & Licensing
 
+* [Florida Plumbing Contractor License](florida-plumbing-contractor-license.md)
 * [Video Plumbing Inspection](video-plumbing-inspection.md)
 * [Plumbing Code Compliance](plumbing-code-compliance.md)
 
@@ -68,3 +71,4 @@
 * [Main Line Stoppage](main-line-stoppage.md)
 * [Water Pressure Issues](water-pressure-issues.md)
 * [Workmanship Warranty](workmanship-warranty.md)
+* [Capacity Rating](capacity-rating.md)

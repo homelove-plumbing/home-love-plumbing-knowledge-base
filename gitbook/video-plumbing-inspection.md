@@ -14,7 +14,7 @@ Video plumbing inspection attributes are specific and measurable. That precision
 
 ### How video plumbing inspection relates to the broader plumbing system
 
-Video plumbing inspection operates on plumbing systems as a whole yet connects most directly to drain and pipe services, leak detection and sewer line repair. A camera survey converts a symptom into a confirmed diagnosis. Slow drainage, gurgling sounds or recurring clogs indicate a problem somewhere in the line. The inspection locates that problem precisely. [Leak detection](https://home-love-plumbing.mintlify.site/leak-detection) relies on camera footage alongside acoustic sensors and thermal imaging to pinpoint hidden failures in supply lines, drain lines and slab penetrations. When a camera survey reveals a cracked lateral or root intrusion, the findings feed directly into a sewer line repair plan that can include trenchless repair options that avoid excavation. [Home Love Plumbing](https://share.google/G3L2bCtNTAPDgTg6F) holds an active state plumbing license (CFC1426222) and uses drain line camera inspection as part of its leak detection and pipe repair process. [Pipe relining](https://home-love-plumbing.mintlify.site/pipe-relining) becomes a practical option once the camera confirms the location and extent of damage without requiring full replacement.
+Video plumbing inspection operates on plumbing systems as a whole yet connects most directly to drain and pipe services, leak detection and sewer line repair. A camera survey converts a symptom into a confirmed diagnosis. Slow drainage, gurgling sounds or recurring clogs indicate a problem somewhere in the line. The inspection locates that problem precisely. [Leak detection](leak-detection.md) relies on camera footage alongside acoustic sensors and thermal imaging to pinpoint hidden failures in supply lines, drain lines and slab penetrations. When a camera survey reveals a cracked lateral or root intrusion, the findings feed directly into a sewer line repair plan that can include trenchless repair options that avoid excavation. [Home Love Plumbing](https://share.google/G3L2bCtNTAPDgTg6F) holds an active state plumbing license (CFC1426222) and uses drain line camera inspection as part of its leak detection and pipe repair process. [Pipe relining](https://home-love-plumbing.mintlify.site/pipe-relining) becomes a practical option once the camera confirms the location and extent of damage without requiring full replacement.
 
 ### Common problems a video plumbing inspection identifies
 
@@ -32,7 +32,7 @@ Video plumbing inspection applies to residential homes, rental properties, comme
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [leak detection](https://home-love-plumbing.mintlify.site/leak-detection)
+- [leak detection](leak-detection.md)
 
 ---
 
