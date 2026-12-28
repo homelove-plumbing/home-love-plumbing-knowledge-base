@@ -6,7 +6,7 @@ Pipe lining, known as trenchless pipe lining or cured-in-place pipe (CIPP) linin
 
 ### Scope and component parts of pipe lining
 
-Pipe lining repairs supply lines, drain lines, sewer laterals and other buried or concealed pipes without removal of the host pipe. The process relies on five core components: a felt or fibreglass liner tube, a resin compound (typically epoxy, polyester or vinyl ester), a calibration tube, a heat or UV source to cure the resin and a camera to confirm the finished result. The liner tube carries the resin, the calibration tube presses the liner outward against the host pipe and the resin hardens into a pipe-within-a-pipe once cured. A related service, [pipe relining](https://home-love-plumbing.mintlify.site/pipe-relining), follows the same principle and sees frequent interchangeable use with CIPP on smaller-diameter residential lines.
+Pipe lining repairs supply lines, drain lines, sewer laterals and other buried or concealed pipes without removal of the host pipe. The process relies on five core components: a felt or fibreglass liner tube, a resin compound (typically epoxy, polyester or vinyl ester), a calibration tube, a heat or UV source to cure the resin and a camera to confirm the finished result. The liner tube carries the resin, the calibration tube presses the liner outward against the host pipe and the resin hardens into a pipe-within-a-pipe once cured. A related service, [pipe relining](pipe-relining.md), follows the same principle and sees frequent interchangeable use with CIPP on smaller-diameter residential lines.
 
 Pipe lining applies to pipes from approximately 4 inches to 96 inches in diameter and therefore covers most residential drain and sewer lines plus larger municipal mains. Lining thickness ranges from 3 mm to 12 mm according to pipe diameter, host pipe condition and selected resin. Available liner materials include epoxy, polyester and vinyl ester resins suited to different chemical exposures and pressure ratings. Epoxy serves as the common choice for residential sewer and drain lines because of its adhesion to clay, cast iron and PVC. Manufacturers rate properly installed CIPP liners for a service life of 50 years or more so the method supplies a long-term repair instead of a temporary patch. Installation occurs by inversion, in which water or air pressure pushes the liner through, or by pull-in-place, in which a cable pulls the liner through. The method chosen depends on pipe diameter, access point location and the number of bends in the run.
 
@@ -30,7 +30,7 @@ Pipe lining services see use in residential homes, commercial buildings and muni
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [pipe relining](https://home-love-plumbing.mintlify.site/pipe-relining)
+- [pipe relining](pipe-relining.md)
 
 ---
 

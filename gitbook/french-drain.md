@@ -56,7 +56,7 @@ French drain installation follows 5 main steps that determine whether the system
 
 - **Connect to a discharge point:** Connect the pipe outlet to a daylight point, a dry well or an approved storm drain so collected water has a clear path away from the property.
 
-Utility lines require location before any excavation begins. In Clearwater, call 811 before digging to confirm underground clearances. Local scheduling and service details come from [Home Love Plumbing](https://share.google/0nNFRmkdMpqGfTwaw). [Pipe relining](https://home-love-plumbing.mintlify.site/pipe-relining) supplies one repair option when sections of an existing French drain have collapsed.
+Utility lines require location before any excavation begins. In Clearwater, call 811 before digging to confirm underground clearances. Local scheduling and service details come from [Home Love Plumbing](https://share.google/0nNFRmkdMpqGfTwaw). [Pipe relining](pipe-relining.md) supplies one repair option when sections of an existing French drain have collapsed.
 
 ### French drain repair: common problems and signs of failure
 

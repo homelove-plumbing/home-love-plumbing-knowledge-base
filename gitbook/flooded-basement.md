@@ -12,7 +12,7 @@ A flooded basement contains several distinct components that each require separa
 
 Flooded basement conditions form one part of the larger water damage category and connect directly to several related situations. Emergency plumber services first address the source event and stop the inflow before water extraction can succeed.
 
-Basement flooding that continues beyond a few hours moves into [structural water damage](structural-water-damage.md), where the effects reach the foundation, floor joists, and load-bearing walls. This shift explains why the duration of flooding functions as an independent factor apart from depth or contamination level. See [Pipe relining](https://home-love-plumbing.mintlify.site/pipe-relining).
+Basement flooding that continues beyond a few hours moves into [structural water damage](structural-water-damage.md), where the effects reach the foundation, floor joists, and load-bearing walls. This shift explains why the duration of flooding functions as an independent factor apart from depth or contamination level. See [Pipe relining](pipe-relining.md).
 
 ### Common causes and signs of a flooded basement
 

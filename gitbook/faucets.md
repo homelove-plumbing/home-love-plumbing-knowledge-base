@@ -18,7 +18,7 @@ Faucets occupy the final position on a building’s supply line, so issues obser
 
 ### Common faucet problems and warning signs
 
-A leaky faucet ranks as the most frequently reported issue. A tap dripping once per second loses approximately 3,000 gallons of water annually. Spout drips generally result from a deteriorated valve cartridge or worn O-ring. Leaks at the base of the spout usually trace to a failed O-ring encircling the spout body. Reduced flow from an individual tap most often stems from a clogged aerator screen that has collected mineral scale and particles; cleaning or replacing the screen takes fewer than 10 minutes. A handle that becomes difficult to operate or continues to spin without halting water flow indicates a stripped cartridge stem. Discolored water leaving the tap, especially with a brown or orange shade, may indicate internal corrosion within an aged brass or galvanized fitting and calls for examination of the supply line located behind the wall. Faucets located in Clearwater encounter accelerated mineral scale formation because the municipal water supply registers higher hardness levels, which shortens the service life of aerators and cartridges relative to regions supplied with softer water. Toilets draw from identical supply lines as faucets, therefore a pressure reduction observed at the [toilet fill valve](https://home-love-plumbing.mintlify.site/toilets) occurring simultaneously with low faucet flow assists a plumber in determining whether the obstruction lies at the fixture or within the shared branch line. Numerous repairs proceed once the homeowner has closed the [plumbing shut off valve](plumbing-shut-off-valve.md).
+A leaky faucet ranks as the most frequently reported issue. A tap dripping once per second loses approximately 3,000 gallons of water annually. Spout drips generally result from a deteriorated valve cartridge or worn O-ring. Leaks at the base of the spout usually trace to a failed O-ring encircling the spout body. Reduced flow from an individual tap most often stems from a clogged aerator screen that has collected mineral scale and particles; cleaning or replacing the screen takes fewer than 10 minutes. A handle that becomes difficult to operate or continues to spin without halting water flow indicates a stripped cartridge stem. Discolored water leaving the tap, especially with a brown or orange shade, may indicate internal corrosion within an aged brass or galvanized fitting and calls for examination of the supply line located behind the wall. Faucets located in Clearwater encounter accelerated mineral scale formation because the municipal water supply registers higher hardness levels, which shortens the service life of aerators and cartridges relative to regions supplied with softer water. Toilets draw from identical supply lines as faucets, therefore a pressure reduction observed at the [toilet fill valve](toilets.md) occurring simultaneously with low faucet flow assists a plumber in determining whether the obstruction lies at the fixture or within the shared branch line. Numerous repairs proceed once the homeowner has closed the [plumbing shut off valve](plumbing-shut-off-valve.md).
 
 ### Faucet installation and replacement in Clearwater
 
@@ -28,7 +28,7 @@ Faucet installation proceeds through a defined sequence of actions: removal of t
 
 - [emergency plumber services](https://home-love-plumbing.mintlify.site/emergency-plumber-services)
 
-- [toilets](https://home-love-plumbing.mintlify.site/toilets)
+- [toilets](toilets.md)
 
 ---
 

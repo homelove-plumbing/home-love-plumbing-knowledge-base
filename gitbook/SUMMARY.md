@@ -23,9 +23,12 @@
 ## Water Heaters
 
 * [Hot Water Outage](hot-water-outage.md)
+* [Venting System for Water Heaters](venting-system-for-water-heaters.md)
+* [Hot Water Cylinder](hot-water-cylinder.md)
 
 ## Pipes & Leaks
 
+* [Pipe Relining](pipe-relining.md)
 * [Leak Detection Equipment](leak-detection-equipment.md)
 * [Pipe Insulation](pipe-insulation.md)
 * [Major Water Leak](major-water-leak.md)
@@ -40,6 +43,7 @@
 * [Overflowing Toilet](overflowing-toilet.md)
 * [Running Toilet](running-toilet.md)
 * [Garbage Disposal Emergency](garbage-disposal-emergency.md)
+* [Toilets](toilets.md)
 * [Faucets](faucets.md)
 * [Garbage Disposals](garbage-disposals.md)
 
@@ -52,6 +56,7 @@
 ## Standards & Licensing
 
 * [Florida Plumbing Contractor License](florida-plumbing-contractor-license.md)
+* [Clog Inspection](clog-inspection.md)
 * [Video Plumbing Inspection](video-plumbing-inspection.md)
 * [Plumbing Code Compliance](plumbing-code-compliance.md)
 

@@ -40,7 +40,7 @@ Floor drains connect directly to a building's drain-waste-vent (DWV) system thro
 
 Floor drains differ from roof drains. A roof drain collects rainwater at a roof surface and routes it to a storm system rather than a sanitary sewer. Floor drains differ from a floor vent, a supply line, and a water inlet, all of which introduce air or water into a space rather than removing liquid waste from it. That distinction has direct diagnostic value. A slow floor drain points to a blockage in the sanitary waste line, not in the supply or ventilation system, and recognizing that difference prevents misdiagnosis at the start of a service call. [Blocked sewer line](blocked-sewer-line.md) service frequently begins with this diagnostic step.
 
-Toilet repair and installation work often runs alongside floor drain service in the same area of a building, since both fixtures tie into the same drain-waste-vent stack. More on that related service is at [toilets](https://home-love-plumbing.mintlify.site/toilets).
+Toilet repair and installation work often runs alongside floor drain service in the same area of a building, since both fixtures tie into the same drain-waste-vent stack. More on that related service is at [toilets](toilets.md).
 
 ### Common problems with clogged floor drains
 
