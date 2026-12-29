@@ -40,8 +40,11 @@
           "hot-water-outage",
           "venting-system-for-water-heaters",
           "florida-water-heater-installation-code",
+          "direct-vent-water-heater",
+          "point-of-use-water-heater",
           "hot-water-cylinder",
-          "sediment-buildup-in-water-heater"
+          "sediment-buildup-in-water-heater",
+          "not-enough-hot-water"
         ]
       },
       {
@@ -103,7 +106,10 @@
           "main-line-stoppage",
           "water-pressure-issues",
           "workmanship-warranty",
+          "temperature-and-pressure-relief-valve",
           "heating-element",
+          "pilot-light-assembly",
+          "flame-arrestor",
           "energy-factor-rating",
           "capacity-rating",
           "first-hour-rating"
