@@ -14,8 +14,11 @@
 * [Drain Snake Equipment](drain-snake-equipment.md)
 * [Severe Drain Clog](severe-drain-clog.md)
 * [French Drain](french-drain.md)
+* [Downspout Drainage](downspout-drainage.md)
 * [Storm Drain Systems](storm-drain-systems.md)
 * [Floor Drains](floor-drains.md)
+* [Sink Drains](sink-drains.md)
+* [Slow Drain](slow-drain.md)
 * [Blocked Sewer Line](blocked-sewer-line.md)
 * [Collapsed Sewer Lines](collapsed-sewer-lines.md)
 * [Bellied Sewer Line](bellied-sewer-line.md)
@@ -24,6 +27,7 @@
 
 * [Hot Water Outage](hot-water-outage.md)
 * [Venting System for Water Heaters](venting-system-for-water-heaters.md)
+* [Florida Water Heater Installation Code](florida-water-heater-installation-code.md)
 * [Hot Water Cylinder](hot-water-cylinder.md)
 
 ## Pipes & Leaks
@@ -77,3 +81,4 @@
 * [Water Pressure Issues](water-pressure-issues.md)
 * [Workmanship Warranty](workmanship-warranty.md)
 * [Capacity Rating](capacity-rating.md)
+* [First Hour Rating](first-hour-rating.md)
