@@ -28,7 +28,10 @@
 * [Hot Water Outage](hot-water-outage.md)
 * [Venting System for Water Heaters](venting-system-for-water-heaters.md)
 * [Florida Water Heater Installation Code](florida-water-heater-installation-code.md)
+* [Direct Vent Water Heater](direct-vent-water-heater.md)
+* [Point of Use Water Heater](point-of-use-water-heater.md)
 * [Hot Water Cylinder](hot-water-cylinder.md)
+* [Not Enough Hot Water](not-enough-hot-water.md)
 
 ## Pipes & Leaks
 
@@ -80,5 +83,7 @@
 * [Main Line Stoppage](main-line-stoppage.md)
 * [Water Pressure Issues](water-pressure-issues.md)
 * [Workmanship Warranty](workmanship-warranty.md)
+* [Pilot Light Assembly](pilot-light-assembly.md)
+* [Flame Arrestor](flame-arrestor.md)
 * [Capacity Rating](capacity-rating.md)
 * [First Hour Rating](first-hour-rating.md)
