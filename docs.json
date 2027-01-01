@@ -41,6 +41,7 @@
           "venting-system-for-water-heaters",
           "florida-water-heater-installation-code",
           "direct-vent-water-heater",
+          "power-vent-water-heater",
           "point-of-use-water-heater",
           "hot-water-cylinder",
           "sediment-buildup-in-water-heater",
@@ -86,7 +87,8 @@
           "florida-plumbing-contractor-license",
           "clog-inspection",
           "video-plumbing-inspection",
-          "plumbing-code-compliance"
+          "plumbing-code-compliance",
+          "american-national-standards-institute-ansi-codes"
         ]
       },
       {
@@ -110,6 +112,7 @@
           "heating-element",
           "pilot-light-assembly",
           "flame-arrestor",
+          "hard-water-scale-buildup",
           "energy-factor-rating",
           "capacity-rating",
           "first-hour-rating"
